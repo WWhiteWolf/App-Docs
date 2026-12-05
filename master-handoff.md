@@ -28,9 +28,9 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: #148-new (2026-12-05). The App
-   Store shows 1.0, build 100. Version 1.1.0, build 128, is Waiting for
-   Review; release is manual. Version 1.2.0, build 129, is on the
+   Remember and My Reminders. Status: #150-new (2026-12-05). The App
+   Store shows 1.1.0, build 128, which Apple approved and Patrick
+   released on 2026-12-05. Release is manual. Version 1.2.0, build 129, is on the
    iPhone from TestFlight and stays off the store. The Skip and visitor
    change is built and waits for the phone. Next is the engine's
    decision tree, decided and written in `docs/reminder-shape.md`, the
