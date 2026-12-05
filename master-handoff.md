@@ -28,18 +28,17 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: #142-new (2026-10-17). Build 125
-   is on the iPhone. Version 1.0 with build 125, and the purchase, are
-   submitted for App Store review. Release is manual. The Paid
-   Applications Schedule was accepted, and the Small Business Program
-   enrollment is submitted and waiting on Apple. The lower rate has
-   not started. The store name is Daily Reminders. `docs/reminder-shape.md` is the live engine
-   detail, brought current this sitting. If no time is entered on an
-   Appointment or a Birthday, 12:00 pm is the default. The Expo App
-   Awards form is ready to paste in `docs/expo-awards.md`; Patrick
-   fills it after the App Store page is public. The form closes
-   October 31. Android number 5 is the internal test on the Galaxy.
-   The public Android listing still waits. The Galaxy free trial waits.
+   Remember and My Reminders. Status: #148-new (2026-12-05). The App
+   Store shows 1.0, build 100. Version 1.1.0, build 128, is Waiting for
+   Review; release is manual. Version 1.2.0, build 129, is on the
+   iPhone from TestFlight and stays off the store. The Skip and visitor
+   change is built and waits for the phone. Next is the engine's
+   decision tree, decided and written in `docs/reminder-shape.md`, the
+   live engine design; then Expo 55 to 58 one step at a time, before
+   the first upload from April 2027. The Small Business Program enrollment is
+   submitted and waiting on Apple. The store name is Daily Reminders.
+   Android number 5 is the internal test on the Galaxy. The public
+   Android listing still waits. The Galaxy free trial waits.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
    on 2026-09-22 that it is going away. Its last recorded working state
