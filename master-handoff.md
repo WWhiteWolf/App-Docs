@@ -28,13 +28,16 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: #150-new (2026-12-05). The App
+   Remember and My Reminders. Status: #152-new (2026-12-05). The App
    Store shows 1.1.0, build 128, which Apple approved and Patrick
    released on 2026-12-05. Release is manual. Version 1.2.0, build 129, is on the
-   iPhone from TestFlight and stays off the store. The Skip and visitor
-   change is built and waits for the phone. Next is the engine's
-   decision tree, decided and written in `docs/reminder-shape.md`, the
-   live engine design; then Expo 55 to 58 one step at a time, before
+   iPhone from TestFlight and stays off the store. The engine's
+   decision tree is being built: piece 1 and the first half of piece 2
+   are done, with a Daily-with-no-time fix at #152-new. The alert loop
+   is next, then the phone try of all of it. The engine is four pieces,
+   in Patrick's names: the translator, the decision tree, the calendar
+   code, and the scheduler (`docs/reminder-shape.md`). Then Expo 55 to
+   58 one step at a time, before
    the first upload from April 2027. The Small Business Program enrollment is
    submitted and waiting on Apple. The store name is Daily Reminders.
    Android number 5 is the internal test on the Galaxy. The public
@@ -197,9 +200,10 @@ this one holds where everything stands (Patrick, Y-15).
   reading copy is `docs/pending.docx`. The rtf that replaced an
   earlier Word copy at #12-new is retired to history. It is generated
   by `docs/make-pending-docx.py`, which proves it matches the txt
-  word for word, and **it is generated when he asks for it, not on a
-  schedule**: regenerating a file whose source has not moved is
-  useless work. Memory's own source list is still `docs/pending.txt`.
+  word for word. **Memory's changed at #152-new:** the txt is
+  Claude's, kept current as things happen, and the Word copy is made
+  at the close of each session. Memory's own source list is still
+  `docs/pending.txt`.
 
   **His ruling behind that is general and worth carrying: write the
   condition, not the ceremony.** A rule saying what to perform does
