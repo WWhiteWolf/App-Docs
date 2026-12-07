@@ -28,21 +28,10 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: #162-new (2026-12-06). The App
-   Store shows 1.1.0, build 128, which Apple approved and Patrick
-   released on 2026-12-05. Release is manual. Version 1.2.0, build 129, is on the
-   iPhone from TestFlight and stays off the store. The engine's
-   decision tree is being built: pieces 1 to 4b are built, and 1 and 2
-   are on the phone. One Time is out of Daily (#162-new), built and not
-   yet committed: something that happens once is an Appointment. Piece
-   5 is next, in three parts. The engine is four pieces,
-   in Patrick's names: the translator, the decision tree, the calendar
-   code, and the scheduler (`docs/reminder-shape.md`). Then Expo 55 to
-   58 one step at a time, before
-   the first upload from April 2027. The Small Business Program enrollment is
-   submitted and waiting on Apple. The store name is Daily Reminders.
-   Android number 5 is the internal test on the Galaxy. The public
-   Android listing still waits. The Galaxy free trial waits.
+   Remember and My Reminders. Status: #163-new (2026-12-06). Version
+   1.1.0, build 128, is on the App Store, and the engine's decision
+   tree is being built. The detail is in that project's
+   `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
    on 2026-09-22 that it is going away. Its last recorded working state
