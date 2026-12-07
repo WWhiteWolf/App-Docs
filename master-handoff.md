@@ -28,13 +28,14 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: #152-new (2026-12-05). The App
+   Remember and My Reminders. Status: #162-new (2026-12-06). The App
    Store shows 1.1.0, build 128, which Apple approved and Patrick
    released on 2026-12-05. Release is manual. Version 1.2.0, build 129, is on the
    iPhone from TestFlight and stays off the store. The engine's
-   decision tree is being built: piece 1 and the first half of piece 2
-   are done, with a Daily-with-no-time fix at #152-new. The alert loop
-   is next, then the phone try of all of it. The engine is four pieces,
+   decision tree is being built: pieces 1 to 4b are built, and 1 and 2
+   are on the phone. One Time is out of Daily (#162-new), built and not
+   yet committed: something that happens once is an Appointment. Piece
+   5 is next, in three parts. The engine is four pieces,
    in Patrick's names: the translator, the decision tree, the calendar
    code, and the scheduler (`docs/reminder-shape.md`). Then Expo 55 to
    58 one step at a time, before
