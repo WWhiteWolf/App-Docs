@@ -28,9 +28,9 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: #164-new (2026-12-06). Version
+   Remember and My Reminders. Status: #165-new (2026-12-07). Version
    1.1.0, build 128, is on the App Store, and the engine's decision
-   tree is being built; piece 5a's engine half is built, its screens
+   tree is being built; piece 5a is built, screens included, and 5b is
    next. The detail is in that project's
    `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
