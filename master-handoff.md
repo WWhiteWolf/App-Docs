@@ -28,12 +28,12 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: 170-new (2026-12-07). Version
-   1.1.0, build 128, is on the App Store, and the engine's decision
-   tree is built: pieces 1 to 6a are committed, and 6b, piece 7 and
-   the time wheels on add and edit are built and not yet committed.
-   Next is Expo, one version at a time. The detail is in that
-   project's `docs/handoff.md`.
+   Remember and My Reminders. Status: 172-new (2026-12-08). Version
+   1.1.0, build 128, is on the App Store. The decision tree is built
+   and now decides by facts alone; that work, 171-new's, and a
+   visitor's row outlined are built, not yet committed or on the
+   phone. Next is Expo, one version at a time, in a session of its
+   own. The detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
    on 2026-09-22 that it is going away. Its last recorded working state
@@ -61,6 +61,10 @@ this one holds where everything stands (Patrick, Y-15).
    `docs-ref/`; §3 not started. elyfont.com DNS is on Cloudflare
    Free; site still from `WWhiteWolf/mystery-tracker` GitHub
    Pages. Network Solutions hosting/Secure Xpress cancelled.
+   elyfont.com is registered with Network Solutions, reached through
+   Domain.com with the same sign-in (two doors, one front room), paid
+   through 2029-05-22 (registry lookup, 171-new). The Hosting Shared
+   plan expired on purpose; its renewal emails are sales mail.
    Cloudflare Access for per-app login is mid-setup: zone was
    still Pending for the Access Domain dropdown; One-time PIN
    missing from Add IdP list in the UI; no custom passcode IdP.
