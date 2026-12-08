@@ -28,11 +28,12 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: 173-new (2026-12-08). Version
-   1.1.0, build 128, is on the App Store. The decision tree is built
-   and committed. Expo moved from 54 to 55, tried on the phone; 56,
-   57 and 58 follow, one at a time. The detail is in that project's
-   `docs/handoff.md`.
+   Remember and My Reminders. Status: 174-new (2026-12-08). Version
+   1.1.0, build 128, is on the App Store. Expo is at 55, committed and
+   tried on the phone; 56, 57 and 58 follow, one at a time. Ahead of
+   them, the Options redesign, holidays included, is designed in
+   `docs/options.md` and not built; next is the state-holiday lookup.
+   The detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
    on 2026-09-22 that it is going away. Its last recorded working state
