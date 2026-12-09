@@ -28,12 +28,14 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: 175-new (2026-12-08). Version
+   Remember and My Reminders. Status: 176-new (2026-12-08). Version
    1.1.0, build 128, is on the App Store. Expo is at 55, committed and
    tried on the phone; 56, 57 and 58 follow, one at a time. Ahead of
-   them, the Options redesign, holidays included, is designed in
-   `docs/options.md` and not built; the holiday lists are done in
-   `docs/holidays.md`, and next is the redesign's build sheet.
+   them, the Options redesign, holidays included: designed in
+   `docs/options.md`, build sheet written in
+   `docs-ref/build-sheets/build-sheet-options.md`, not built. Next is
+   the lookup of states' observed days (177-new), then building from
+   Step 1 (178-new).
    The detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
