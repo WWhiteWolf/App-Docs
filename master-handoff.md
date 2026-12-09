@@ -28,10 +28,11 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status: 182-new (2026-12-09). Version
-   1.1.0, build 128, is on the App Store. Expo is at 55, committed and
-   tried on the phone; 56, 57 and 58 follow, one at a time, and 56 is
-   next (183-new). The Options redesign, holidays included, designed in
+   Remember and My Reminders. Status: 183-new (2026-12-09). Version
+   1.1.0, build 128, is on the App Store. Expo 55 is tried on the
+   phone. 56 is in on the Mac only and skips the phone, because Expo
+   advises 57 for a memory problem in 56 (Patrick). 57 is next and goes
+   on the phone, then 58. The Options redesign, holidays included, designed in
    `docs/options.md`, is built through Step 6 (178-new to 182-new) and
    goes on the phone with a later Expo build. Step 7, the User's Guide,
    goes with the guide rewrite.
