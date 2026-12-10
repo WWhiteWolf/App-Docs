@@ -29,10 +29,7 @@ this one holds where everything stands (Patrick, Y-15).
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
    Remember and My Reminders. Status: version 1.1.0, build 128, is on
-   the App Store. Expo 57 is on the phone as build 137; then 58. Next
-   is making Options plug-in: Steps 1 to 4 of its build sheet are
-   built, with all of Holidays in its folder and its move on control
-   bits; Step 5, clearing up and the proof, is next. The Options redesign, holidays included, designed in
+   the App Store. Expo 57 is on the phone as build 137; then 58. Options plug-in is built, all five steps (190-new), and Flexible is saved as a switch. Next is Time zone's saved shape, then out-of-date doc wording. The Options redesign, holidays included, designed in
    `docs/options.md`, is built through Step 6 and is not on the phone
    yet. Step 7, the User's Guide, goes with the guide rewrite.
    The detail is in that project's `docs/handoff.md`.
