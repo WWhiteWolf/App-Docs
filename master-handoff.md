@@ -30,9 +30,8 @@ this one holds where everything stands (Patrick, Y-15).
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
    Remember and My Reminders. Status: version 1.1.0, build 128, is on
    the App Store. Expo 57 is on the phone as build 137; then 58. Next
-   is making Options plug-in: the modularity survey is done, and its
-   build sheet is written with its questions settled, waiting for
-   Patrick's review before Step 1. The Options redesign, holidays included, designed in
+   is making Options plug-in: Steps 1 and 2 of its build sheet are
+   built, and Step 3, the Monthly pair, is next. The Options redesign, holidays included, designed in
    `docs/options.md`, is built through Step 6 and is not on the phone
    yet. Step 7, the User's Guide, goes with the guide rewrite.
    The detail is in that project's `docs/handoff.md`.
