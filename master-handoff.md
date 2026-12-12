@@ -28,11 +28,11 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 212-new (2026-12-12): version
+   Remember and My Reminders. Status at 213-new (2026-12-12): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
-   build 137, then 58. The engine's code findings are done on the Mac,
-   13 the last. Next is the clean-up of the Timer, Memory Test, Vault
-   and Shopping, as one piece; the next phone build waits for it.
+   build 137, then 58. The clean-up of the Timer, Memory Test, Vault
+   and Shopping is done on the Mac. The next phone build is ready, when
+   Patrick chooses; then early reminders get only OK.
    The detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
@@ -112,6 +112,9 @@ this one holds where everything stands (Patrick, Y-15).
   depended on Claude remembering slipped: the closing check, and naming
   the rules in each go. A build report now ends with "What the closing
   check found", so a skipped check shows.
+  Each rules file now opens with Patrick's line "I am in no hurry. I work
+  alone. Be thorough. No shortcuts.", on trial to see whether it cuts the
+  shortcuts he still finds when he asks at the end of a piece.
 - **How Claude reports in the chat is one rule, rule 19 of
   `Projects/CLAUDE.md`.** It stays in the root file rather than a rules
   file, because it applies to every reply and that file always arrives.

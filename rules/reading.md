@@ -1,9 +1,10 @@
 # Rules for reading
 
-Do not use an easier way over the better or best way. If there is any
-question, check the options or bring it to me. Do not put the same thing
-in more than one place unless it is absolutely necessary. Do not make any
-edits without an explicit Go.
+I am in no hurry. I work alone. Be thorough. No shortcuts. Do not use an
+easier way over the better or best way. If there is any question, check
+the options or bring it to me. Do not put the same thing in more than
+one place unless it is absolutely necessary. Do not make any edits
+without an explicit Go.
 
 ## The load
 
