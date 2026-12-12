@@ -28,11 +28,11 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 209-new (2026-12-11): version
+   Remember and My Reminders. Status at 210-new (2026-12-12): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
    build 137, then 58. The engine's code fixes are under way on the Mac:
-   finding 12 and the design documents' merge wait for Patrick's review;
-   next is "every three months" in one place, then findings 13 and 14.
+   the design documents' merge, finding 12 and "every three months" in
+   one place are approved; next are findings 13 and 14.
    The detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
@@ -103,6 +103,11 @@ this one holds where everything stands (Patrick, Y-15).
   `Projects/.gitignore` lists all five project folders, each already
   a repository, so   the root one tracks only the loose files at its
   own level and never nests.
+- **Rules by kind of work are on trial.** The plan is
+  `App-Docs/rules-by-kind-of-work.md`. The four rules files are in
+  `App-Docs/rules/`, and the trigger lines are at the end of rule 8 of
+  `Projects/CLAUDE.md`. The old copies of each rule stay where they
+  are until Patrick is satisfied the trial has proved itself.
 - **Patrick is one person, not a team** (Patrick, #66-new). He works
   alone. He makes the rules. Stop responding to him as subject to the
   rules, and stop telling him about the rules he already knows
@@ -177,8 +182,9 @@ this one holds where everything stands (Patrick, Y-15).
   something moves the strategy (Patrick, #146) — not at the
   routine refresh.
 - At session end: the docs refresh gets its own rule-8 go,
-  every time. Claude drafts nothing at session end — no opener
-  note and no commit texts; Patrick writes his own (Y-1).
+  every time. Claude drafts no opener note; Patrick writes his
+  own. Claude drafts the commit texts at the close, when Patrick
+  asks for them.
 - At session end, always ask Patrick whether he wants the
   project's pending list updated (Patrick, MT#7) — pending goes
   stale on major decisions and new docs files, not just code

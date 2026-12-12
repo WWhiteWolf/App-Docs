@@ -1,8 +1,9 @@
 # Rules by kind of work — a proposal to try
 
-Patrick's idea, from Memory's session 209-new on 2026-12-11. It is not in
-use yet. Nothing that is in place now is deleted or changed until this has
-proved itself in practice.
+Patrick's idea, from Memory's session 209-new on 2026-12-11. Steps 1 and 2
+of "How to try it" are done, and the trial, step 3, is running. Nothing
+that is in place now is deleted or changed until this has proved itself in
+practice.
 
 ## Why
 
