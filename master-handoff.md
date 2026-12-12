@@ -28,11 +28,12 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 213-new (2026-12-12): version
+   Remember and My Reminders. Status at 214-new (2026-12-12): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
-   build 137, then 58. The clean-up of the Timer, Memory Test, Vault
-   and Shopping is done on the Mac. The next phone build is ready, when
-   Patrick chooses; then early reminders get only OK.
+   build 137, then 58. Everything built since build 137 is on the Mac,
+   and the next phone build is ready when Patrick chooses. Next: the
+   engine's calendar piece, agreed and built first thing; then early
+   reminders get only OK.
    The detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
