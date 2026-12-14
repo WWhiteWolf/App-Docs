@@ -30,12 +30,12 @@ this one holds where everything stands (Patrick, Y-15).
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
    Remember and My Reminders. Status at 227-new (2026-12-13): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
-   build 141, then 58. The code analysis has read every file: 126
-   findings, 67 still open. Restore from a backup, saves that fail,
+   build 141, then 58. The code analysis has read every file: 128
+   findings, 66 still open. Restore from a backup, saves that fail,
    pages that could not read the reminders, Done on the dated kinds,
    un-check and answering an older alert are fixed on the Mac and wait
-   for a new build. Next is finishing the engine, which has nine findings
-   left, Bucket List's Done first; then one phone build, then each part in
+   for a new build. Next is finishing the engine, which has seven findings
+   left; then one phone build, then each part in
    turn. A log of the app's own is planned, and is not built until that
    build has been tried.
    The detail is in that project's `docs/handoff.md`.
