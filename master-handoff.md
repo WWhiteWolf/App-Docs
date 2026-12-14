@@ -28,13 +28,16 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 226-new (2026-12-13): version
+   Remember and My Reminders. Status at 227-new (2026-12-13): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
-   build 141, then 58. The code analysis has read every file: 124
-   findings, 68 still open. Restore from a backup, saves that fail,
-   pages that could not read the reminders, and Done on the dated kinds
-   are fixed on the Mac and wait for a new build. Next is finishing the
-   engine, which has nine findings left, then each part in turn.
+   build 141, then 58. The code analysis has read every file: 126
+   findings, 67 still open. Restore from a backup, saves that fail,
+   pages that could not read the reminders, Done on the dated kinds,
+   un-check and answering an older alert are fixed on the Mac and wait
+   for a new build. Next is finishing the engine, which has nine findings
+   left, Bucket List's Done first; then one phone build, then each part in
+   turn. A log of the app's own is planned, and is not built until that
+   build has been tried.
    The detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
