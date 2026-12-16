@@ -28,7 +28,7 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 230-new (2026-12-16): version
+   Remember and My Reminders. Status at 231-new (2026-12-16): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
    build 141, then 58. The code analysis has read every file: 128
    findings, 66 still open. Restore from a backup, saves that fail,
@@ -41,7 +41,10 @@ this one holds where everything stands (Patrick, Y-15).
    fault that is on build 141. A fresh sitting then checked each Mac
    fix: each works, none was found to break anything else, and four
    small spots done the easier way are noted in that project's
-   `docs/code-analysis.md`. The engine's seven findings, then one phone build,
+   `docs/code-analysis.md`. The "Coming up" warning is put back on the Mac in
+   the two places it was taken away, at Patrick's decision. The Bucket List
+   page comes off the app for good. The engine's remaining findings, then one
+   phone build,
    then each part in turn, were the order agreed before. A log of the
    app's own is planned, and is not built until that build has been
    tried.
