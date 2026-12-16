@@ -28,7 +28,7 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 229-new (2026-12-16): version
+   Remember and My Reminders. Status at 230-new (2026-12-16): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
    build 141, then 58. The code analysis has read every file: 128
    findings, 66 still open. Restore from a backup, saves that fail,
@@ -38,9 +38,10 @@ this one holds where everything stands (Patrick, Y-15).
    than it fixes. Where each problem behind the Mac fixes came from is
    traced in that project's `docs/fault-origins.md`: most were in build
    128, some came with the engine rebuild, and one fix brought in a
-   fault that is on build 141. Proposed next, not yet given its go: a
-   fresh sitting checks each Mac fix for whether it works and was done
-   the right way. The engine's seven findings, then one phone build,
+   fault that is on build 141. A fresh sitting then checked each Mac
+   fix: each works, none was found to break anything else, and four
+   small spots done the easier way are noted in that project's
+   `docs/code-analysis.md`. The engine's seven findings, then one phone build,
    then each part in turn, were the order agreed before. A log of the
    app's own is planned, and is not built until that build has been
    tried.
