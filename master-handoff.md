@@ -28,30 +28,20 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 231-new (2026-12-16): version
+   Remember and My Reminders. Status at 233-new (2026-12-17): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
    build 141, then 58. The code analysis has read every file: 128
-   findings, 64 still open. Restore from a backup, saves that fail,
-   pages that could not read the reminders, Done on the dated kinds,
-   un-check and answering an older alert are fixed on the Mac and wait
-   for a new build. Patrick is concerned that the fixing breaks more
-   than it fixes. Where each problem behind the Mac fixes came from is
-   traced in that project's `docs/fault-origins.md`: most were in build
-   128, some came with the engine rebuild, and one fix brought in a
-   fault that is on build 141. A fresh sitting then checked each Mac
-   fix: each works, none was found to break anything else, and four
-   small spots done the easier way are noted in that project's
-   `docs/code-analysis.md`. The "Coming up" warning is put back on the Mac in
-   the two places it was taken away, at Patrick's decision. The Bucket List
-   page comes off the app for good. The engine's remaining findings, then one
-   phone build,
-   then each part in turn, were the order agreed before. At Patrick's decision
-   they come before the app's own log. Three are left: 128, 124, and 11's noon,
-   which goes with 124; 18, 23, 29 and 40 are fixed on the Mac. Piece 3, finding
-   124, is for a fresh sitting and waits on his answer about older backups that
-   hold a One Time. A log of the
-   app's own is planned, and is not built until that build has been
-   tried.
+   findings, 62 still open. Patrick is concerned that the fixing breaks
+   more than it fixes; where each problem behind the Mac fixes came from is
+   traced in that project's `docs/fault-origins.md`, and a fresh sitting
+   found each Mac fix works. Many fixes wait on the Mac for one phone
+   build. The engine's list is down to one, finding 128, which waits for
+   his word. The engine no longer reads saves made by older builds, except
+   the One Time turn, which stays by his decision. Restore now leaves out a
+   reminder it does not know and keeps the rest. The Bucket List page comes
+   off the app for good. Next, agreed: a last check over the whole engine,
+   in a fresh sitting, then one phone build. A log of the app's own is
+   planned, and is not built until that build has been tried.
    The detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
