@@ -31,7 +31,7 @@ this one holds where everything stands (Patrick, Y-15).
    Remember and My Reminders. Status at 231-new (2026-12-16): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
    build 141, then 58. The code analysis has read every file: 128
-   findings, 66 still open. Restore from a backup, saves that fail,
+   findings, 64 still open. Restore from a backup, saves that fail,
    pages that could not read the reminders, Done on the dated kinds,
    un-check and answering an older alert are fixed on the Mac and wait
    for a new build. Patrick is concerned that the fixing breaks more
@@ -45,7 +45,11 @@ this one holds where everything stands (Patrick, Y-15).
    the two places it was taken away, at Patrick's decision. The Bucket List
    page comes off the app for good. The engine's remaining findings, then one
    phone build,
-   then each part in turn, were the order agreed before. A log of the
+   then each part in turn, were the order agreed before. At Patrick's decision
+   they come before the app's own log. Three are left: 128, 124, and 11's noon,
+   which goes with 124; 18, 23, 29 and 40 are fixed on the Mac. Piece 3, finding
+   124, is for a fresh sitting and waits on his answer about older backups that
+   hold a One Time. A log of the
    app's own is planned, and is not built until that build has been
    tried.
    The detail is in that project's `docs/handoff.md`.
