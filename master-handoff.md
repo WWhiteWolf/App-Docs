@@ -28,17 +28,16 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 251-new (2026-12-21): version
+   Remember and My Reminders. Status at 252-new (2026-12-21): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as build
    144, which carries the whole engine and all five parts of the code
    analysis. Written on the Mac and waiting for a build: the form no longer
    flashing when adding waits for payment, every pop-up naming a reminder by
-   its saved name, Holidays' More about words, and the drawing speed-up
-   taking every page. The test set runs 1048 of 1048. The code analysis has
-   135 findings: 118 done, 1 withdrawn, 12 about the tests and left out, and
-   4 open — 67, 93, 115 and 124. Findings 93 and 115 are left with the code
-   checker's small reports only, which are next and not yet laid out for
-   Patrick. The pending list is his tracking list and is kept in his plain
+   its saved name, Holidays' More about words, the drawing speed-up
+   taking every page, and the code checker's small reports all answered.
+   The test set runs 1050 of 1050. The code analysis has 135 findings:
+   122 done, 1 withdrawn, and 12 about the tests and left out; none is
+   open. The pending list is his tracking list and is kept in his plain
    words. The Bucket List page comes off the app for good. The
    detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
