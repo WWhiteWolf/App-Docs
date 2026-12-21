@@ -28,17 +28,16 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 247-new (2026-12-18): version
+   Remember and My Reminders. Status at 249-new (2026-12-20): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as
-   build 142, which carries the whole engine; Patrick uses it daily and
-   nothing new looks wrong, with the designed tests still to do. The
-   test set runs 1034 of 1034. The code analysis: 134 findings, 21
-   still open; parts two, three and four are finished — part four's
-   last pieces, the purchase notice's price from Apple and the
-   shared-piece cleanup, are built on the Mac and ride the next build —
-   and part five, the pages in `app/`, is the next sitting, starting
-   with its read. The Bucket List page comes off the app for good. The
-   detail is in that project's `docs/handoff.md`.
+   build 144, which carries the whole engine and all five parts of the
+   code analysis, so nothing written on the Mac is waiting for a build;
+   Patrick uses it daily and nothing new looks wrong, with the designed
+   tests still to do. The test set runs 1047 of 1047. The code analysis
+   is finished: 134 findings, 114 done, 1 withdrawn, 11 about the tests
+   and left out, and 8 open — 26, 67, 70, 84, 93, 111, 115 and 124, of
+   which only 111 and 84 wait on Patrick. The Bucket List page comes off
+   the app for good. The detail is in that project's `docs/handoff.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
    on 2026-09-22 that it is going away. Its last recorded working state
@@ -115,7 +114,7 @@ this one holds where everything stands (Patrick, Y-15).
   are until Patrick is satisfied the trial has proved itself.
   In its first full use the files gave the right yardstick, but what
   depended on Claude remembering slipped: the closing check, and naming
-  the rules in each go. A build report now ends with "What the closing
+  the rules in each go. A piece's report now ends with "What the closing
   check found", so a skipped check shows.
   Each rules file now opens with Patrick's line "I am in no hurry. I work
   alone. Be thorough. No shortcuts.", on trial to see whether it cuts the
