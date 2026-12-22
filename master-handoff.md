@@ -28,10 +28,10 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 257-new (2026-12-22): version
-   1.1.0, build 128, is on the App Store; Expo 57 is on the phone as build
-   144, which carries the whole engine and all five parts of the code
-   analysis. Eleven items are written on the Mac and wait for a build: the form
+   Remember and My Reminders. Status at 258-new (2026-12-22): version
+   1.1.0, build 128, is on the App Store; Expo 58 is on the phone as build
+   147, which carries the whole engine, all five parts of the code
+   analysis, and twelve items new since build 144, none tried yet: the form
    no longer flashing when adding waits for payment, every pop-up naming a
    reminder by its saved name, Holidays' More about words, the drawing
    speed-up taking every page, the code checker's small reports all
@@ -42,8 +42,8 @@ this one holds where everything stands (Patrick, Y-15).
    Weekly's Edit page showing the day it now comes on, un-check, Delete,
    deleting a missed line and reordering no longer waiting for payment after
    the free month, and the backup carrying the page logs, with Replace for a
-   fresh start and Merge for a phone that already has things. Expo 58 is
-   next, in a session of its own.
+   fresh start and Merge for a phone that already has things, and the move
+   to Expo 58, the set built for iOS 27.
    The code analysis is finished, the leads it noted included. The pending
    list is his tracking list and is kept in his plain words. The Bucket List
    page comes off the app for good. The detail is in that project's
