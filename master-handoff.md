@@ -28,7 +28,7 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 253-new (2026-12-21): version
+   Remember and My Reminders. Status at 254-new (2026-12-21): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as build
    144, which carries the whole engine and all five parts of the code
    analysis. Written on the Mac and waiting for a build: the form no longer
@@ -36,9 +36,10 @@ this one holds where everything stands (Patrick, Y-15).
    its saved name, Holidays' More about words, the drawing speed-up
    taking every page, the code checker's small reports all answered,
    Settings saying so when it cannot read the name and the three times and
-   reading them again on each return, and a time un-checked after its day
-   listed as missed.
-   The test set runs 1077 of 1077. The code analysis has 135 findings:
+   reading them again on each return, a time un-checked after its day
+   listed as missed, and the three typed-date places working one way, with
+   a day of one's own a row whose draft has its own Save.
+   The test set runs 1078 of 1078. The code analysis has 135 findings:
    122 done, 1 withdrawn, and 12 about the tests and left out; none is
    open. The pending list is his tracking list and is kept in his plain
    words. The Bucket List page comes off the app for good. The
