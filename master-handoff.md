@@ -28,22 +28,24 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 254-new (2026-12-21): version
+   Remember and My Reminders. Status at 256-new (2026-12-21): version
    1.1.0, build 128, is on the App Store; Expo 57 is on the phone as build
    144, which carries the whole engine and all five parts of the code
-   analysis. Written on the Mac and waiting for a build: the form no longer
-   flashing when adding waits for payment, every pop-up naming a reminder by
-   its saved name, Holidays' More about words, the drawing speed-up
-   taking every page, the code checker's small reports all answered,
-   Settings saying so when it cannot read the name and the three times and
-   reading them again on each return, a time un-checked after its day
-   listed as missed, and the three typed-date places working one way, with
-   a day of one's own a row whose draft has its own Save.
-   The test set runs 1078 of 1078. The code analysis has 135 findings:
-   122 done, 1 withdrawn, and 12 about the tests and left out; none is
-   open. The pending list is his tracking list and is kept in his plain
-   words. The Bucket List page comes off the app for good. The
-   detail is in that project's `docs/handoff.md`.
+   analysis. Ten items are written on the Mac and wait for a build: the form
+   no longer flashing when adding waits for payment, every pop-up naming a
+   reminder by its saved name, Holidays' More about words, the drawing
+   speed-up taking every page, the code checker's small reports all
+   answered, Settings saying so when it cannot read the name and the three
+   times and reading them again on each return, a time un-checked after its
+   day listed as missed, the three typed-date places working one way, with
+   a day of one's own a row whose draft has its own Save, a flexible
+   Weekly's Edit page showing the day it now comes on, and un-check, Delete,
+   deleting a missed line and reordering no longer waiting for payment after
+   the free month.
+   The code analysis is finished, the leads it noted included. The pending
+   list is his tracking list and is kept in his plain words. The Bucket List
+   page comes off the app for good. The detail is in that project's
+   `docs/handoff.md`, and the test count in its `docs/testing.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
    on 2026-09-22 that it is going away. Its last recorded working state
