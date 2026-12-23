@@ -41,8 +41,9 @@ this one holds where everything stands (Patrick, Y-15).
    moment he will tap Merge, his real reminders kept, and nothing is built
    for them. The test clock build, a second app named Reminders Test whose
    clock he sets, for the long-run tests, is written on the Mac from its
-   sheet and waits for his build. One build sheet is one session, at his
-   word. His decisions:
+   sheet; its build is blocked until Expo fixes the tool's Apple sign-in,
+   which Apple changed on 2026-12-23. One build sheet is one session, at
+   his word. His decisions:
    the testing is done once, on the finished app; and the large changes, the
    User's Guide rewrite and the medicines log, are set aside for now. The
    pending list is his tracking list and is kept in his plain words. The App Store page still names the
