@@ -28,29 +28,22 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 261-new (2026-12-22): version
-   1.1.0, build 128, is on the App Store; Expo 58 is on the phone as build
-   150, which carries the whole engine, all five parts of the code
-   analysis, the move to Expo 58, the set built for iOS 27, the twelve items
-   new since build 144, and the two pieces that waited after that: the
-   Delete button hidden until a swipe, which Expo 58's swipe part had left
-   showing, and the hold, slide and tap on the rows and the Home tiles read
-   the hook way of Gesture Handler 3, with Home's rearranging rebuilt the
-   pages' way so a hold survives. What is on the phone to try is under
-   Built & To Be Tested in that project's `docs/pending.txt`. Three pieces
-   written since wait for a build: every rounded card in the app drawn by
-   the one card, with Backup's three big buttons kept; the App's log,
-   his name for the hidden record, taking in every save and every failed
-   save; and the Bucket List page off the app, whatever was saved on it
-   deleted the first time the build opens, at his word. His decisions: the
-   building is finished first and the testing is then done once, on the
-   finished app, the first test file not made again; and the large changes,
-   the User's Guide rewrite and the medicines log, are set aside for now.
-   The code analysis is finished, the leads it noted included. The pending
-   list is his tracking list and is kept in his plain words. The App Store
-   page still names the Bucket List; the list for the next store upload is
-   in that project's `docs/connect-submit.md`. The detail is in its
-   `docs/handoff.md`, and the test count in its `docs/testing.md`.
+   Remember and My Reminders. Status at 262-new (2026-12-22): version
+   1.1.0, build 128, is on the App Store; build 151, from the Expo 58 set, is
+   on his phone, installed fresh on an emptied phone, and carries everything
+   written, the three pieces that had waited included: every rounded card
+   drawn by the one card, the App's log taking in every save and every failed
+   save, and the Bucket List page off the app. Nothing waits for a build. The
+   test set for the test no Mac check covers is made, as a maker that writes
+   the backup file for the moment it is loaded, and was to be loaded through
+   Replace on the evening of 2026-12-22, with the results read from the App's
+   log at the next session. His decisions: the testing is done once, on the
+   finished app; and the large changes, the User's Guide rewrite and the
+   medicines log, are set aside for now. The pending list is his tracking
+   list and is kept in his plain words. The App Store page still names the
+   Bucket List; the list for the next store upload is in that project's
+   `docs/connect-submit.md`. The detail is in its `docs/handoff.md`, and the
+   test count in its `docs/testing.md`.
 4. **Students-Assistant — iPhone and web** — Alpha, and it is on his
    phone. Folder: `Projects/Students-Assistant`. Status: Patrick said
    on 2026-09-22 that it is going away. Its last recorded working state
