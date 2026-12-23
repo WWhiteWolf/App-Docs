@@ -28,19 +28,17 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 262-new (2026-12-22): version
+   Remember and My Reminders. Status at 263-new (2026-12-23): version
    1.1.0, build 128, is on the App Store; build 151, from the Expo 58 set, is
-   on his phone, installed fresh on an emptied phone, and carries everything
-   written, the three pieces that had waited included: every rounded card
-   drawn by the one card, the App's log taking in every save and every failed
-   save, and the Bucket List page off the app. Nothing waits for a build. The
-   test set for the test no Mac check covers is made, as a maker that writes
-   the backup file for the moment it is loaded, and was to be loaded through
-   Replace on the evening of 2026-12-22, with the results read from the App's
-   log at the next session. His decisions: the testing is done once, on the
-   finished app; and the large changes, the User's Guide rewrite and the
-   medicines log, are set aside for now. The pending list is his tracking
-   list and is kept in his plain words. The App Store page still names the
+   on his phone. The phone test ran on the evening of 2026-12-22 and the
+   morning after, read from the App's log, and the app did what the design
+   says in every test; Replace and Merge were tried on the phone the same day
+   and did as designed. His ruling that every page opens with the one header,
+   at one height and in one band, is written, and the piece bringing Home and
+   Chalendar to the others is written and waits for a build. His decisions:
+   the testing is done once, on the finished app; and the large changes, the
+   User's Guide rewrite and the medicines log, are set aside for now. The
+   pending list is his tracking list and is kept in his plain words. The App Store page still names the
    Bucket List; the list for the next store upload is in that project's
    `docs/connect-submit.md`. The detail is in its `docs/handoff.md`, and the
    test count in its `docs/testing.md`.
