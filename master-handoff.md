@@ -28,7 +28,7 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 268-new (2026-12-23): version
+   Remember and My Reminders. Status at 269-new (2026-12-26): version
    1.1.0, build 128, is on the App Store; build 151, from the Expo 58 set, is
    on his phone. The phone test ran on the evening of 2026-12-22 and the
    morning after, read from the App's log, and the app did what the design
@@ -39,10 +39,11 @@ this one holds where everything stands (Patrick, Y-15).
    of trying what is left, the three Merge files of test reminders for the
    same-evening tests are written: the Mac script makes each file for the
    moment he will tap Merge, his real reminders kept, and nothing is built
-   for them. The test clock build, a second app named Reminders Test whose
-   clock he sets, for the long-run tests, is written on the Mac from its
-   sheet; its build is blocked until Expo fixes the tool's Apple sign-in,
-   which Apple changed on 2026-12-23. One build sheet is one session, at
+   for them. The test clock build, a second app named Reminders Test whose clock he
+   sets, for the long-run tests, is on his phone as build 1 since 2026-12-26,
+   let in at Apple with an App Store Connect team key because the tool's
+   Apple ID sign-in has been broken since 2026-12-23; the Clock tests are
+   next on his list. One build sheet is one session, at
    his word. His decisions:
    the testing is done once, on the finished app; and the large changes, the
    User's Guide rewrite and the medicines log, are set aside for now. The
