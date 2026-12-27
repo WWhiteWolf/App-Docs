@@ -28,28 +28,29 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 271-new (2026-12-26): version
-   1.1.0, build 128, is on the App Store; build 151, from the Expo 58 set, is
-   on his phone. The phone test ran on the evening of 2026-12-22 and the
-   morning after, read from the App's log, and the app did what the design
-   says in every test; Replace and Merge were tried on the phone the same day
-   and did as designed. His ruling that every page opens with the one header,
-   at one height and in one band, is written, and the piece bringing Home and
-   Chalendar to the others is written and waits for a build. The Clock
-   tests, in the test clock build, a second app named Reminders Test whose
-   clock he sets, were run on 2026-12-26 from that project's
-   `docs/clock-tests.md`: the thirteen Clock tests and the backup test all
-   matched, and he deleted Reminders Test from his phone that evening. Its
-   build is let in at Apple with an App Store Connect team key because the
-   tool's Apple ID sign-in has been broken since 2026-12-23. One fault was
-   found in it: Save in the Test Clock window sets the clock, but the row on
-   Settings keeps its old words until Settings is opened fresh; its fix is
-   not written. The tests that need an alert to arrive use three Merge files
-   of test reminders, each made by the Mac script for the moment he will tap
-   Merge, his real reminders kept. He ran the first, file A, in the real app
-   on the evening of 2026-12-26, and everything he tried matched, the App's
-   log agreeing; its last reminder, A6, goes on into the next two mornings,
-   and files B and C are still to run. One build sheet is
+   Remember and My Reminders. Status at 272-new (2026-12-27): version
+   1.1.0, build 128, is on the App Store; build 152, from the Expo 58 set, is
+   on his phone, and it carries the piece bringing Home and Chalendar to the
+   one header, at one height and in one band, to try. The test set went on
+   through Replace on 2026-12-22 and did as designed, with Replace and
+   Merge. The Clock tests, in the test clock build, a second app named
+   Reminders Test whose clock he sets, were run on 2026-12-26 from that
+   project's `docs/clock-tests.md`: all matched, and he deleted Reminders
+   Test from his phone. Its build is let in at Apple with an App Store
+   Connect team key because the tool's Apple ID sign-in has been broken
+   since 2026-12-23. One fault was found in it: Save in the Test Clock
+   window sets the clock, but the row on Settings keeps its old words until
+   Settings is opened fresh; its fix is not written. The tests that need an
+   alert to arrive use Merge files of test reminders, made by the Mac script
+   for the moment he will tap Merge, his real reminders kept. File A was run
+   on 2026-12-26 and file B on 2026-12-27, from `docs/merge-tests.md`, and
+   everything he tried matched; file C is not run, the Clock tests having
+   shown nearly all of it, and its two leftovers were made by hand. Four
+   test reminders are left for the morning of 2026-12-28, and the evening
+   time in Settings is put back after them. His decision that day: Delay 1
+   Month is to go by the date, not by 30 days; it is not written. His next
+   work is the design of a new feature, a means of sending the App's log to
+   him through Feedback, Export, or both. One build sheet is
    one session, at his word. His decisions:
    the testing is done once, on the finished app; and the large changes, the
    User's Guide rewrite and the medicines log, are set aside for now. The
