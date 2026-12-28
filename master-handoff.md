@@ -28,12 +28,12 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 273-new (2026-12-27): version
-   1.1.0, build 128, is on the App Store; build 152, from the Expo 58 set, is
+   Remember and My Reminders. Status at 274-new (2026-12-28): version
+   1.1.0, build 128, is on the App Store; build 153, from the Expo 58 set, is
    on his phone, and it carries the piece bringing Home and Chalendar to the
-   one header, at one height and in one band, to try. On it the Home badges
-   will not slide after Edit Home Screen; the fix is written on the Mac and
-   waits for a build. The test set went on
+   one header, at one height and in one band, to try, and the fix for the
+   Home badges that would not slide after Edit Home Screen, which he tried
+   and said works. Nothing written is waiting for a build. The test set went on
    through Replace on 2026-12-22 and did as designed, with Replace and
    Merge. The Clock tests, in the test clock build, a second app named
    Reminders Test whose clock he sets, were run on 2026-12-26 from that
@@ -47,12 +47,13 @@ this one holds where everything stands (Patrick, Y-15).
    for the moment he will tap Merge, his real reminders kept. File A was run
    on 2026-12-26 and file B on 2026-12-27, from `docs/merge-tests.md`, and
    everything he tried matched; file C is not run, the Clock tests having
-   shown nearly all of it, and its two leftovers were made by hand. Four
-   test reminders are left for the morning of 2026-12-28, and the evening
-   time in Settings is put back after them. His decision that day: Delay 1
+   shown nearly all of it, and its two leftovers were made by hand. The last
+   four test reminders were run on the morning of 2026-12-28 and everything
+   matched, which finishes the files; three test reminders are still on his
+   phone, his to delete. His decision of 2026-12-27: Delay 1
    Month is to go by the date, not by 30 days; it is not written. His next
    work is the design of a new feature, a means of sending the App's log to
-   him. Decided that day and not written: a button on Feedback sends the
+   him. Decided on 2026-12-27 and not written: a button on Feedback sends the
    whole App's log by itself, names X-ed out, the log holding each reminder
    whole, and the app and phone details added at the sending. Noted the same
    day: Calendar is to show the holidays that are in play, not designed, and
