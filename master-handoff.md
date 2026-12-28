@@ -28,10 +28,12 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 272-new (2026-12-27): version
+   Remember and My Reminders. Status at 273-new (2026-12-27): version
    1.1.0, build 128, is on the App Store; build 152, from the Expo 58 set, is
    on his phone, and it carries the piece bringing Home and Chalendar to the
-   one header, at one height and in one band, to try. The test set went on
+   one header, at one height and in one band, to try. On it the Home badges
+   will not slide after Edit Home Screen; the fix is written on the Mac and
+   waits for a build. The test set went on
    through Replace on 2026-12-22 and did as designed, with Replace and
    Merge. The Clock tests, in the test clock build, a second app named
    Reminders Test whose clock he sets, were run on 2026-12-26 from that
@@ -50,7 +52,12 @@ this one holds where everything stands (Patrick, Y-15).
    time in Settings is put back after them. His decision that day: Delay 1
    Month is to go by the date, not by 30 days; it is not written. His next
    work is the design of a new feature, a means of sending the App's log to
-   him through Feedback, Export, or both. One build sheet is
+   him. Decided that day and not written: a button on Feedback sends the
+   whole App's log by itself, names X-ed out, the log holding each reminder
+   whole, and the app and phone details added at the sending. Noted the same
+   day: Calendar is to show the holidays that are in play, not designed, and
+   whether an Appointment keeps the Holidays option is his to think over. One
+   build sheet is
    one session, at his word. His decisions:
    the testing is done once, on the finished app; and the large changes, the
    User's Guide rewrite and the medicines log, are set aside for now. The
