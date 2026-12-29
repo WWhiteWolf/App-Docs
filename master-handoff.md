@@ -28,7 +28,7 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 274-new (2026-12-28): version
+   Remember and My Reminders. Status at 275-new (2026-12-28): version
    1.1.0, build 128, is on the App Store; build 153, from the Expo 58 set, is
    on his phone, and it carries the piece bringing Home and Chalendar to the
    one header, at one height and in one band, to try, and the fix for the
@@ -49,8 +49,11 @@ this one holds where everything stands (Patrick, Y-15).
    everything he tried matched; file C is not run, the Clock tests having
    shown nearly all of it, and its two leftovers were made by hand. The last
    four test reminders were run on the morning of 2026-12-28 and everything
-   matched, which finishes the files; three test reminders are still on his
-   phone, his to delete. His decision of 2026-12-27: Delay 1
+   matched, which finishes the files; two test reminders, B6 and 1st Test,
+   are still on his phone, his to delete. Every line to try on his list was then held against
+   the tests, the same day: what a test had shown, and nine lines he verified
+   on his phone himself, came off, so Built & To Be Tested holds only what
+   is still his to try or to say he has. His decision of 2026-12-27: Delay 1
    Month is to go by the date, not by 30 days; it is not written. His next
    work is the design of a new feature, a means of sending the App's log to
    him. Decided on 2026-12-27 and not written: a button on Feedback sends the
