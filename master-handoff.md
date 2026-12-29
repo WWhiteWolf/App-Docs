@@ -28,12 +28,13 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 277-new (2026-12-29): version
+   Remember and My Reminders. Status at 278-new (2026-12-29): version
    1.1.0, build 128, is on the App Store; build 153, from the Expo 58 set, is
    on his phone, and it carries the piece bringing Home and Chalendar to the
    one header, at one height and in one band, to try, and the fix for the
    Home badges that would not slide after Edit Home Screen, which he tried
-   and said works. Nothing written is waiting for a build. The test set went on
+   and said works. Sending the App's log from Feedback is written and waits
+   for a build. The test set went on
    through Replace on 2026-12-22 and did as designed, with Replace and
    Merge. The Clock tests, in the test clock build, a second app named
    Reminders Test whose clock he sets, were run on 2026-12-26 from that
@@ -54,16 +55,18 @@ this one holds where everything stands (Patrick, Y-15).
    the tests, the same day: what a test had shown, and nine lines he verified
    on his phone himself, came off, so Built & To Be Tested holds only what
    is still his to try or to say he has. His decision of 2026-12-27: Delay 1
-   Month is to go by the date, not by 30 days; it is not written. His next
-   work is writing the code for a new feature, a means of sending the App's
-   log to him, from its build sheet, written on 2026-12-29 and proved on the
-   Mac on a copy, with no code written yet: a button on Feedback opens a
+   Month is to go by the date, not by 30 days; it is not written. A new feature, a
+   means of sending the App's log to him, was written on 2026-12-29 from its
+   build sheet, and the Mac tests pass, with nothing of it tried on a phone
+   yet: a button on Feedback opens a
    letter in the phone's own Mail holding the form's answers, with one file
    attached that holds the whole App's log, the reminders and the settings as
    they stand, and the app and phone details, names and typed notes X-ed
    out; a link in the Feedback pop-up opens the User's Guide at a new section
    on it; and a plain message points to the Guide when Mail is not set up.
-   It adds three Expo parts and needs a new build before he can try it. He
+   Its three Expo parts are installed, and it needs a new build before he can
+   try it. A Mac test now fails when the Guide in the app and the Guide
+   document differ. He
    writes the updated User's Guide himself, with an overview and links. Still
    his: the words written after he agreed to the drafts. Found on 2026-12-29: the Daily Reminders store page says "Data
    Not Collected" and links to the Mystery Clues Track Sheet privacy page,
