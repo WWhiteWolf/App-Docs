@@ -28,7 +28,7 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 279-new (2026-12-30): version
+   Remember and My Reminders. Status at 280-new (2026-12-30): version
    1.1.0, build 128, is on the App Store; build 155, from the Expo 58 set, is
    on his phone, and it carries the piece bringing Home and Chalendar to the
    one header, at one height and in one band, to try, the fix for the
@@ -71,8 +71,11 @@ this one holds where everything stands (Patrick, Y-15).
    pop-up of Leave or Save, and nothing else covers the page, a tap on an
    alert included. Its first part is written on the Mac, with the Mac tests
    passing, and is to be reworked; the rest waits for a fresh session, and
-   none of it is on a phone. First for the next session, at his word:
-   checking the design document against the code. A Mac test now fails when the Guide in the app and the Guide
+   none of it is on a phone. At 280-new the design document was
+   held against the code, part by part: nearly all of it matched, 21
+   differences were found, and nothing was changed; the list is in that
+   project's `docs/handoff.md`. The check of that work against his rule is
+   left for a fresh session, and each difference is his to say. A Mac test now fails when the Guide in the app and the Guide
    document differ. He
    writes the updated User's Guide himself, with an overview and links. Still
    his: the words written after he agreed to the drafts. Found on 2026-12-29: the Daily Reminders store page says "Data
