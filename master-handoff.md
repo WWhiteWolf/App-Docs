@@ -28,7 +28,7 @@ this one holds where everything stands (Patrick, Y-15).
    next.
 3. **Daily Reminders — iPhone and Android** — Alpha.
    Folder: `Projects/elderlyassistant`. Earlier names were A Place To
-   Remember and My Reminders. Status at 281-new (2026-12-30): version
+   Remember and My Reminders. Status at 282-new (2026-12-30): version
    1.1.0, build 128, is on the App Store; build 155, from the Expo 58 set, is
    on his phone, and it carries the piece bringing Home and Chalendar to the
    one header, at one height and in one band, to try, the fix for the
@@ -70,8 +70,13 @@ this one holds where everything stands (Patrick, Y-15).
    page that must be finished first. Leaving with a change not saved brings a
    pop-up of Leave or Save, and nothing else covers the page, a tap on an
    alert included. Its first part is written on the Mac, with the Mac tests
-   passing, and is to be reworked; the rest waits for a fresh session, and
-   none of it is on a phone. At 280-new the design document was
+   passing, and is to be reworked. At 282-new the code for the rest was read
+   and the piece was put to him; he gave no go, no code was changed, and
+   none of it is on a phone. His decisions of 2026-12-30, not written: the
+   free month ends at midnight, never in the middle of a day, with the
+   payment pop-up at the first opening after it and a warning one day
+   before; and a New or Edit open at that midnight keeps its Save, the
+   payment pop-up waiting until it is closed. At 280-new the design document was
    held against the code, part by part, and 21 differences were found. At
    281-new that work was checked against his rule and the design document
    was brought in line with the app, with no code changed; what is left of
